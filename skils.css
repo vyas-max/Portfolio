@@ -1,0 +1,26 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    color:black;
+    text-align: center;
+    padding: 20px;
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #f8f9fa;
+}
+.background{
+     background-color:  #DDDAD0;
+}
+h1{
+    margin:50px !important;
+    margin-left: auto !important;
+}
+.navbar{
+    padding-bottom: 10px;
+
+}

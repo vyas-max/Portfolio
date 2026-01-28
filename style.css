@@ -1,0 +1,91 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  color: black;
+  text-align: center;
+  padding: 20px;
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #f8f9fa;
+}
+
+.img {
+  box-shadow: 30px 30px 30px rgba(0, 0, 0, 0.3) !important;
+  width: 300px;
+  height: 40vh;
+  border: solid 2px azure;
+  border-radius: 200px;
+
+  transition: transform 0.3s;
+  /* margin: 20px auto; */
+  /* display: block; */
+  /* display: inline; */
+  /* margin-left: 0%; */
+
+  margin-bottom: 40px;
+  margin-top: 50px;
+}
+
+.navbar {
+  /* color: white !important; */
+  background-color: #57564F;
+  /* padding: 0px; */
+  /* /* border  solid ;  */
+  /* border-radius: 11px; */
+  margin-bottom: 10px !important;
+  margin-top: 0px;
+}
+
+/* Navbar Brand Styling */
+.navbar-brand {
+  font-weight: bold;
+  color: white !important;
+  font-size: 1.5rem;
+}
+
+/* Nav Link Styling */
+.nav-link {
+  margin-right: 15px;
+  color: white !important;
+  transition: color 0.3s, border-bottom 0.3s;
+}
+
+.nav-link:hover {
+  color: #007bff;
+  border-bottom: 3px solid #007bff;
+  transition: 1000ms;
+}
+
+/* Toggler Button Styling */
+.custom-toggler {
+  border: 2px solid #007bff;
+  border-radius: 5px;
+  padding: 5px 10px;
+  transition: background-color 0.5s, border-color 0.5s;
+}
+
+.custom-toggler:hover {
+  background-color: #007bff;
+  border-color: #0056b3;
+}
+
+.carouselExampleIndicators {
+  width: 50%;
+  height: 50vh;
+  margin: auto;
+}
+
+.carousel-inner {
+  /* margin-bottom: 400px; */
+  /* margin-top: 0%; */
+}
+
+.text {
+  margin-top: 100px !important;
+}
